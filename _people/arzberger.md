@@ -58,7 +58,4 @@ I am a PhD candidate in Computer Science at the Delft University of Technology. 
 
 My PhD research evolves around identifying, understanding and mitigating negative implications of machine learning systems. This involves uncovering harms as well as knowledge and value gaps in generative models but also entails conceptualizing, prototyping and testing of harm mitigation, and knowledge elicitation and integration tools/workflows.
 
-More information about my projects can be found on my [Website](https://anne6433.wixsite.com/website-5).
-
-
-
+More information about my projects can be found on my [Website](https://anne6433.wixsite.com/portfolio).
